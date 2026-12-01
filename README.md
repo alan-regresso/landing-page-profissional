@@ -37,6 +37,6 @@ npm run dev
 
 ## Captura de tela
 (Adicione aqui um print da página publicada, conforme solicitado na atividade.)
-
+![alt text](image-1.png)
 ## Observação
 Os links individuais de alguns projetos e as demonstrações online precisam ser confirmados/atualizados pelo autor. Não foram inventados links de demonstração.
